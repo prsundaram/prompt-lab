@@ -1,0 +1,20 @@
+{
+  "status": "pending",
+  "audio_file": "lesson-01-narration.mp3",
+  "voice_direction": "Warm adult male mentor; neutral Indian English; natural, conversational, confident, and patient. Clear consonants, light emphasis on P-R-O-M-P-T, short pauses between examples.",
+  "reference_words_per_minute": 140,
+  "duration_seconds": 202,
+  "subtitle_cue_method": "Split each scene script at sentence punctuation and distribute sentence cues proportionally by word count across the scene duration. The player uses this same method.",
+  "scenes": [
+    {"index": 1, "start_seconds": 0, "end_seconds": 21, "title": "The problem with vague prompts"},
+    {"index": 2, "start_seconds": 21, "end_seconds": 42, "title": "Meet P-R-O-M-P-T"},
+    {"index": 3, "start_seconds": 42, "end_seconds": 61, "title": "P — Purpose", "checkpoint": true},
+    {"index": 4, "start_seconds": 61, "end_seconds": 82, "title": "R — Role"},
+    {"index": 5, "start_seconds": 82, "end_seconds": 104, "title": "O — Output"},
+    {"index": 6, "start_seconds": 104, "end_seconds": 123, "title": "M — Markers", "checkpoint": true},
+    {"index": 7, "start_seconds": 123, "end_seconds": 141, "title": "P — Parameters", "checkpoint": true},
+    {"index": 8, "start_seconds": 141, "end_seconds": 160, "title": "T — Tone"},
+    {"index": 9, "start_seconds": 160, "end_seconds": 178, "title": "Assemble the complete prompt"},
+    {"index": 10, "start_seconds": 178, "end_seconds": 202, "title": "Knowledge check", "checkpoint": true}
+  ]
+}
