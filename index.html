@@ -61,6 +61,70 @@ body{background:#f5f1e8}
 .next-lesson{background:var(--ink);color:white;padding:12px 18px;font-size:13px}
 @media(max-width:800px){.learn-shell{grid-template-columns:1fr;gap:24px;padding:18px}.lesson-nav{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding:0 0 12px;border-bottom:1px solid var(--line)}.lesson-nav section{display:flex;gap:4px;white-space:nowrap}.lesson-nav h3{display:none}.lesson-link{width:auto;white-space:nowrap;border-left:0;border-bottom:2px solid transparent}.lesson-link.current{border-bottom-color:var(--orange);background:transparent}.lesson-link.visited:after{content:" ✓"}.learn-top{padding:12px 18px}}
 @media(max-width:520px){.days{grid-template-columns:1fr}.hero{padding:44px 0 36px}.lesson-article h1{font-size:36px}.lesson-deck{font-size:17px}.lesson-end{align-items:stretch;flex-direction:column}.next-lesson,.learned{width:100%}}
+
+/* Mobile-first responsive fixes */
+:root{--surface2:#eee9df}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+img,svg{max-width:100%}
+.wrap,.hero>div,.art,.day{min-width:0}
+.hero h1,.day h3{overflow-wrap:anywhere}
+.progress{min-width:0}
+@media(max-width:900px){
+ .wrap{padding-left:22px;padding-right:22px}
+ .hero{grid-template-columns:minmax(0,1.1fr) minmax(210px,.9fr);gap:20px;padding:48px 0 36px}
+ .hero h1{font-size:clamp(38px,6vw,58px)}
+ .art{padding:12px}
+ .learn-shell{grid-template-columns:210px minmax(0,1fr);gap:28px}
+}
+@media(max-width:680px){
+ html{scroll-padding-top:92px}
+ .top{position:sticky;top:0;padding:10px 14px;gap:8px;flex-wrap:wrap}
+ .brand{font-size:10px;letter-spacing:.055em;max-width:100%}
+ .top nav{order:3;width:100%;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--line)}
+ .top nav a{font-size:12px}
+ .wrap{padding:0 17px}
+ .hero{grid-template-columns:minmax(0,1fr);padding:35px 0 28px;gap:20px}
+ .hero h1{font-size:clamp(39px,10.5vw,54px);line-height:1.04}
+ .lead{font-size:16px;line-height:1.55}
+ .art{width:100%;max-width:410px;margin:0 auto;padding:10px}
+ .stats{justify-content:space-between;gap:10px;margin-top:22px}
+ .stats b{font-size:22px}.stats small{font-size:11px}
+ .progress{display:grid;grid-template-columns:auto minmax(35px,1fr) auto;gap:10px;padding:13px 0}
+ .progress small{font-size:11px}
+ .section{padding:38px 0}
+ .section h2{font-size:34px}
+ .weeks{grid-template-columns:minmax(0,1fr);gap:10px}
+ .week{padding:15px 4px}
+ .week b{font-size:21px}
+ .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+ .filters::-webkit-scrollbar{display:none}
+ .filter{white-space:nowrap;flex:0 0 auto}
+ .days{grid-template-columns:minmax(0,1fr);gap:0}
+ .day{min-height:0;padding:16px 4px;gap:9px}
+ .day h3{font-size:19px}
+ .day .foot{font-size:10px}
+ .cap{grid-template-columns:minmax(0,1fr);padding:22px 18px;gap:12px}
+ .cap h2{font-size:32px}
+ .footer{line-height:1.7}
+ .learn-top{padding:11px 15px}
+ .learn-shell{display:block;padding:15px 17px 35px}
+ .lesson-nav{position:sticky;top:0;z-index:4;background:var(--paper);margin:0 -17px 20px;padding:8px 17px;max-height:none}
+ .lesson-article h1{font-size:36px}
+ .lesson-deck{font-size:16px}
+ .reading-section{padding:20px 0}
+ .reading-section h2{font-size:23px}
+ .prompt-sample{padding:15px;font-size:14px;overflow-wrap:anywhere}
+ .challenge-panel,.reflection{padding:17px}
+ .lesson-end{align-items:stretch;flex-direction:column}
+ .next-lesson,.learned{width:100%}
+}
+@media(max-width:360px){
+ .brand{font-size:9px}
+ .hero h1{font-size:37px}
+ .stats{gap:6px}
+ .stats small{font-size:10px}
+ .lesson-article h1{font-size:32px}
+}
 </style></head><body>
 <header class="top"><div class="brand"><span>PE</span> / PROMPT ENGINEERING FIELD SCHOOL</div><nav><a href="#curriculum">Curriculum</a><a href="#method">Method</a><a href="#capstone">Capstone</a></nav></header>
 <main class="wrap"><section class="hero"><div><div class="eyebrow">Self-paced · 21 days · Zero code</div><h1>Think clearly.<br><em>Prompt better.</em><br>Engineer with AI.</h1><p class="lead">A practical challenge for Java engineers who want to turn everyday AI conversations into reliable engineering workflows. One focused lesson, one challenge and one knowledge check each day.</p><a class="primary" href="#curriculum">Start the challenge ↗</a><div class="stats"><div><b>21</b><small>Daily lessons</small></div><div><b>3</b><small>Learning stages</small></div><div><b>0</b><small>Code required</small></div></div></div><div class="art"><svg viewBox="0 0 520 390" role="img" aria-label="Illustration of a learning path connecting context, analysis and verification"><path d="M55 300C130 300 130 90 250 90s110 200 205 80" fill="none" stroke="#d96b3b" stroke-width="4" stroke-dasharray="8 9"/><circle cx="55" cy="300" r="28" fill="#252a27"/><circle cx="250" cy="90" r="38" fill="#d96b3b"/><circle cx="455" cy="170" r="30" fill="#526d5b"/><g fill="#fff" font-size="13" font-weight="700" text-anchor="middle"><text x="55" y="305">ASK</text><text x="250" y="95">THINK</text><text x="455" y="175">CHECK</text></g><g fill="#252a27" font-size="12" font-weight="700"><text x="40" y="355">01 / CONTEXT</text><text x="215" y="35">02 / ANALYSIS</text><text x="390" y="225">03 / VERIFY</text></g><rect x="130" y="180" width="115" height="58" rx="7" fill="#fffdf8" stroke="#d7d1c5"/><path d="M148 198h78M148 210h58M148 222h67" stroke="#b8b2a6" stroke-width="4" stroke-linecap="round"/><rect x="330" y="280" width="120" height="58" rx="7" fill="#fffdf8" stroke="#d7d1c5"/><path d="M348 298h80M348 310h56M348 322h68" stroke="#b8b2a6" stroke-width="4" stroke-linecap="round"/></svg></div></section>
